@@ -13,7 +13,7 @@ export default function Home() {
       <main>
         <Header title="Welcome to SDLab!" />
         <p className="description">
-          Get started by editing <code>pages/index.js</code>
+          Hey! This is Abou
         </p>
        <h3>Contributors:</h3>
        <table border="1">
